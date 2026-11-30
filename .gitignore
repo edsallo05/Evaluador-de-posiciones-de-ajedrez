@@ -1,0 +1,21 @@
+# Entorno virtual y caché de Python
+venv/
+__pycache__/
+*.pyc
+
+# Variables de entorno (posibles secretos)
+.env
+
+# Motor de ajedrez (binario de terceros, pesa más de 100 MB)
+*.exe
+
+# Datos pesados o intermedios
+data/*.zst
+data/*.jsonl
+*.crdownload
+
+# Modelos entrenados (se regeneran con train.py)
+models/
+
+# Configuración local de Streamlit
+.streamlit/
