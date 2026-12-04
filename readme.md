@@ -1,6 +1,6 @@
 # Evaluador de posiciones de ajedrez con aprendizaje automático
 
-**Autor:** Eduardo Alejandro Saqueiro López
+**Autor:** Eduardo Alejandro Salgueiro López
 **Asignatura:** Inteligencia Artificial
 
 ## Descripción
