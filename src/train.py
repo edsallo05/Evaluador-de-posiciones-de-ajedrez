@@ -20,6 +20,7 @@ COLUMNAS_X = [
     "actividad_blancas", "actividad_negras",
     "rey_expuesto_blancas", "rey_expuesto_negras",
     "turno_blancas",
+    "piezas_colgadas_blancas", "piezas_colgadas_negras",
 ]
 
 
